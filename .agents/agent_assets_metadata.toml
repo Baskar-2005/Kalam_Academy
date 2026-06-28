@@ -1,0 +1,62 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "ieS6IYMMybxmjP_9c2FGH"
+uri = "file://artifacts/kalams-academy/public/images/hero-bg.png"
+type = "image"
+title = "Warm golden hour classroom"
+
+[[generated]]
+id = "576Y8tCB1GPYtR1l3t07A"
+uri = "file://artifacts/kalams-academy/public/images/faculty-1.png"
+type = "image"
+title = "Male Indian faculty portrait"
+
+[[generated]]
+id = "3AY-1kLsdKYzY4dpSWKXE"
+uri = "file://artifacts/kalams-academy/public/images/faculty-2.png"
+type = "image"
+title = "Female Indian faculty portrait"
+
+[[generated]]
+id = "itq2X2pD2EO4NZs3m9W0S"
+uri = "file://artifacts/kalams-academy/public/images/faculty-3.png"
+type = "image"
+title = "Senior male faculty portrait"
+
+[[generated]]
+id = "WnWsIfVF8Wl9urUrBvb7B"
+uri = "file://artifacts/kalams-academy/public/images/faculty-4.png"
+type = "image"
+title = "Young female faculty portrait"
+
+[[generated]]
+id = "cU33qALh39wJuSDPxk_M2"
+uri = "file://artifacts/kalams-academy/public/images/gallery-1.png"
+type = "image"
+title = "Students taking mock exam"
+
+[[generated]]
+id = "4dZ56I7t4whFkz8w-V01R"
+uri = "file://artifacts/kalams-academy/public/images/gallery-2.png"
+type = "image"
+title = "Teacher explaining on board"
+
+[[generated]]
+id = "IwFHBNtfQ-QFiJWck5lwq"
+uri = "file://artifacts/kalams-academy/public/images/gallery-3.png"
+type = "image"
+title = "Close up of study material"
+
+[[generated]]
+id = "UD39VUesPNNnKZiKjRBir"
+uri = "file://artifacts/kalams-academy/public/images/gallery-4.png"
+type = "image"
+title = "Students discussing together"
+
+[[generated]]
+id = "lwcqfgeHNk2h-LV_p3OTr"
+uri = "file://artifacts/kalams-academy/public/images/gallery-5.png"
+type = "image"
+title = "Student achieving success"

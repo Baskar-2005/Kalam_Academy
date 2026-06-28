@@ -1,0 +1,559 @@
+# KALAM'S ACADEMY — AWWWARDS QUALITY COACHING ACADEMY WEBSITE
+
+You are an Award-Winning UI/UX Designer, Creative Director, Motion Designer, and Senior Full Stack Developer.
+
+Build an **Awwwards-quality**, **warm**, **professional**, **motivational**, and **student-focused** website for **KALAM'S ACADEMY**.
+
+This is **NOT** a typical coaching center website.
+
+It should feel like a place where dreams begin and success is built through guidance, discipline, and dedication.
+
+Take inspiration from:
+
+* Unacademy
+* BYJU'S
+* Khan Academy
+* Physics Wallah
+* Allen Career Institute
+* FIITJEE
+* Apple Education
+* Awwwards Educational Websites
+
+The website should instantly inspire trust in parents and confidence in students.
+
+---
+
+# IMPORTANT
+
+Install and configure **UI UX Pro Max**
+
+```bash
+npm install -g ui-ux-pro-max-cli
+
+uipro init --ai codex
+```
+
+Also install:
+
+* React
+* TypeScript
+* TailwindCSS
+* Framer Motion
+* GSAP
+* Lenis Smooth Scroll
+* SwiperJS
+* React Hook Form
+* React CountUp
+* React Icons
+* Lucide React
+* Lottie React
+
+---
+
+# DESIGN STYLE
+
+Warm
+
+Minimal
+
+Elegant
+
+Professional
+
+Educational
+
+Editorial
+
+Glassmorphism
+
+Modern
+
+Calm
+
+Inspirational
+
+---
+
+# TYPOGRAPHY
+
+Use **Poppins** throughout.
+
+Large headings
+
+Comfortable spacing
+
+Readable typography
+
+Premium hierarchy
+
+---
+
+# COLOR PALETTE
+
+Background
+
+#FFFDF8
+
+Primary Blue
+
+#2563EB
+
+Warm Orange
+
+#F59E0B
+
+Soft Sky Blue
+
+#DBEAFE
+
+Soft Green
+
+#DCFCE7
+
+Cream White
+
+#FAF7F2
+
+Text
+
+#1E293B
+
+Cards
+
+rgba(255,255,255,.78)
+
+Soft shadows
+
+Rounded corners
+
+---
+
+# HERO SECTION ⭐⭐⭐⭐⭐
+
+Create an emotional and inspiring hero section.
+
+Background:
+
+A bright modern classroom with natural sunlight streaming through large windows. Students are studying with focus while a mentor guides them. Books, notebooks, and learning materials are neatly arranged. Trees are visible outside the windows, creating a peaceful learning atmosphere.
+
+Headline
+
+## Dream • Learn • Achieve
+
+Subheadline
+
+Preparing students for TNPSC, Government Exams, Aptitude Training, Competitive Exams, and career success through expert guidance, personalized mentoring, and disciplined learning.
+
+Buttons
+
+Enroll Now
+
+Book Free Demo Class
+
+Explore Courses
+
+Floating Cards
+
+⭐ 5.0 Google Rating
+
+🎯 TNPSC Experts
+
+📚 Personalized Coaching
+
+🏆 Success Driven Learning
+
+---
+
+# HERO ANIMATIONS
+
+Website loads
+
+↓
+
+Morning sunlight slowly brightens the classroom
+
+↓
+
+Window curtains move gently
+
+↓
+
+Trees outside sway softly
+
+↓
+
+Books open slightly
+
+↓
+
+Floating knowledge particles appear
+
+↓
+
+Headline reveals word by word
+
+↓
+
+Buttons fade in
+
+↓
+
+Student success cards slide up
+
+Everything should feel peaceful and motivating.
+
+---
+
+# PREMIUM AMBIENT ANIMATIONS
+
+Instead of flowers or leaves:
+
+Create subtle educational ambient animations.
+
+Use
+
+📖 Floating book pages
+
+✏️ Tiny pencils drifting
+
+📚 Soft paper particles
+
+🕊️ Birds flying outside windows
+
+☀️ Warm sunlight rays
+
+🍃 Tree leaves gently swaying outside
+
+💡 Small glowing knowledge particles
+
+📜 Notebook page turns
+
+🖋️ Ink stroke transitions
+
+🧠 Soft neural connection lines
+
+Animations must remain subtle and never distract from the content.
+
+---
+
+# WHY KALAM'S ACADEMY
+
+Premium Glass Cards
+
+Experienced Faculty
+
+One-to-One Mentoring
+
+Daily Practice Tests
+
+Weekly Mock Exams
+
+Current Affairs
+
+Previous Year Question Discussions
+
+Affordable Coaching
+
+Small Batch Size
+
+Doubt Clearing Sessions
+
+Career Guidance
+
+Motivational Mentorship
+
+---
+
+# COURSES SECTION ⭐⭐⭐⭐⭐
+
+Do NOT use ordinary cards.
+
+Create an interactive learning roadmap.
+
+Courses
+
+TNPSC
+
+Group 1
+
+Group 2
+
+Group 4
+
+SSC
+
+Banking
+
+Railway
+
+Aptitude
+
+General Studies
+
+Spoken English
+
+Reasoning
+
+Current Affairs
+
+Each course expands with
+
+Course Overview
+
+Duration
+
+Faculty
+
+Syllabus
+
+Success Rate
+
+Demo Video
+
+Enroll Button
+
+Smooth Framer Motion transitions.
+
+---
+
+# SUCCESS JOURNEY
+
+Animated timeline.
+
+Student Joins
+
+↓
+
+Foundation Classes
+
+↓
+
+Daily Practice
+
+↓
+
+Weekly Tests
+
+↓
+
+Performance Analysis
+
+↓
+
+Mock Interviews
+
+↓
+
+Government Exam
+
+↓
+
+Success
+
+---
+
+# STUDENT DASHBOARD PREVIEW
+
+Homework
+
+Attendance
+
+Online Tests
+
+Study Materials
+
+Performance Reports
+
+AI Progress Analysis
+
+---
+
+# MOCK TEST PORTAL
+
+Interactive interface.
+
+Upcoming Tests
+
+Previous Tests
+
+Leaderboard
+
+Performance Analytics
+
+Instant Results
+
+---
+
+# FACULTY SHOWCASE
+
+Professional profile cards.
+
+Qualification
+
+Experience
+
+Specialization
+
+Student Reviews
+
+Teaching Philosophy
+
+---
+
+# TESTIMONIALS
+
+Video testimonials
+
+Student reviews
+
+Parent feedback
+
+Animated carousel
+
+---
+
+# STUDY MATERIALS
+
+Download PDFs
+
+Practice Papers
+
+Current Affairs
+
+Question Banks
+
+E-books
+
+Daily Notes
+
+---
+
+# GALLERY
+
+Pinterest-style masonry gallery.
+
+Classroom
+
+Seminars
+
+Workshops
+
+Student Activities
+
+Results
+
+Achievements
+
+---
+
+# ADMISSION FORM
+
+Beautiful multi-step admission wizard.
+
+Student Information
+
+↓
+
+Course Selection
+
+↓
+
+Educational Qualification
+
+↓
+
+Preferred Batch
+
+↓
+
+Contact Details
+
+↓
+
+Submit
+
+Generate PDF confirmation.
+
+---
+
+# CONTACT
+
+Google Maps
+
+WhatsApp
+
+Call
+
+Email
+
+Book Counseling Session
+
+---
+
+# PREMIUM MICRO INTERACTIONS
+
+• Books gently open while scrolling.
+
+• Paper pages flip between sections.
+
+• Sunlight moves subtly throughout the page.
+
+• Knowledge particles float continuously.
+
+• Buttons have soft ripple effects.
+
+• Cards lift naturally on hover.
+
+• Timeline draws itself while scrolling.
+
+• Icons animate gently.
+
+• Progress bars fill smoothly.
+
+• Glass reflections move softly.
+
+---
+
+# EXCLUSIVE FEATURES ⭐⭐⭐⭐⭐
+
+AI Career Guidance Quiz
+
+Interactive Government Exam Roadmap
+
+TNPSC Syllabus Explorer
+
+Study Planner Generator
+
+Daily Current Affairs Widget
+
+Mock Test Dashboard
+
+Student Progress Tracker
+
+Parent Portal Preview
+
+Faculty Booking System
+
+Counseling Appointment Booking
+
+Download Prospectus
+
+Success Stories Timeline
+
+Leaderboard
+
+Achievement Wall
+
+Floating WhatsApp Support
+
+SEO Optimized
+
+Accessibility 100
+
+Performance 95+
+
+---
+
+# FINAL GOAL
+
+Create a website that feels like stepping into a modern learning academy where ambition meets guidance. Every interaction should inspire confidence, discipline, and hope. Parents should immediately trust the institution, while students should feel motivated to begin their journey toward government exam success. The design should be elegant, emotionally engaging, and polished enough to stand alongside the best educational websites in the world.

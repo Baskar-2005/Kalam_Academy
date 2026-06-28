@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Kalam's Academy"
+version = "1.0.0"
+id = "artifacts/kalams-academy"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21229
+
+[services.development]
+run = "pnpm --filter @workspace/kalams-academy run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/kalams-academy", "run", "build" ]
+publicDir = "artifacts/kalams-academy/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21229"
+BASE_PATH = "/"
