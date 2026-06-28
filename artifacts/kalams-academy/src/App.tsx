@@ -19,17 +19,21 @@ function Router() {
 }
 
 function App() {
-  const [loaded, setLoaded] = useState(false);
+  // `siteVisible` = true means the site content is mounted (underneath the book covers)
+  // The LoadingScreen calls onComplete as it starts opening — so content appears under the opening book
+  const [siteVisible, setSiteVisible] = useState(false);
 
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
-        <LoadingScreen onComplete={() => setLoaded(true)} />
-        {loaded && (
+        {/* Site content mounts first when loading screen signals ready */}
+        {siteVisible && (
           <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
             <Router />
           </WouterRouter>
         )}
+        {/* Loading screen sits on top; calls onComplete as book starts opening */}
+        <LoadingScreen onComplete={() => setSiteVisible(true)} />
         <Toaster />
       </TooltipProvider>
     </QueryClientProvider>
